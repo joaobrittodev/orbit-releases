@@ -1,13 +1,13 @@
 # Orbit Local — instaladores
 
-Distribuição pública do aplicativo Orbit Local para Windows x64.
+Aplicativo para Windows x64.
 
-**[Baixar Orbit Local 0.5.0](https://github.com/joaobrittodev/orbit-releases/releases/download/v0.5.0/Orbit-Local-Setup-0.5.0-x64.exe)**
+**[Baixar a versão mais recente](https://github.com/joaobrittodev/orbit-releases/releases/latest)**
 
-[Ver todas as versões](https://github.com/joaobrittodev/orbit-releases/releases).
+A partir da versão 0.5.1, fechar no X mantém o Orbit e as contas abertos em segundo plano. Clique no ícone perto do relógio para abrir; use **Sair do Orbit** para encerrar.
 
-O aplicativo verifica novas versões automaticamente. Você também pode consultar **Configurações → Atualizações**.
+O app consulta novas versões automaticamente. Você também pode usar **Configurações → Atualizações**.
 
-Este repositório recebe somente instaladores e metadados de atualização. O código é mantido em um repositório privado. Contas, sessões e extensões do usuário permanecem no seu computador.
+Este repositório recebe somente instaladores e metadados de atualização. O código permanece privado, e os dados das contas ficam no computador do usuário.
 
-O instalador ainda não possui assinatura digital.
+Instalador sem assinatura digital.
